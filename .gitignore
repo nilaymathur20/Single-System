@@ -1,0 +1,25 @@
+# Build artifacts
+build/
+*.o
+*.a
+*.so
+*.out
+
+# Model files (large binaries)
+models/*.bin
+models/*.gguf
+
+# Audio files
+audio/*.wav
+audio/*.mp3
+audio/*.raw
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
